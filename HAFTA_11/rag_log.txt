@@ -1,0 +1,64 @@
+Tarih/Saat: 2026-12-07 13:54:46
+Soru: Uzaktan çalışma için kimden onay alınmalıdır?
+Cevap: HATA: İşlem sırasında beklenmeyen bir hata oluştu: 401 UNAUTHENTICATED. {'error': {'code': 401, 'message': 'API key not valid. Please pass a valid API key.', 'status': 'UNAUTHENTICATED', 'details': [{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'ACCESS_TOKEN_TYPE_UNSUPPORTED', 'metadata': {'method': 'google.ai.generativelanguage.v1beta.GenerativeService.GenerateContent', 'service': 'generativelanguage.googleapis.com'}}]}}
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 13:56:21
+Soru: $env:GEMINI_API_KEY="AQ.Ab8RN6IrZXvVKbM3UNEiAsQvOUFLkdofKJVB1W7I-LSH5ZKkPw"
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 13:57:02
+Soru: Sağlık raporu kaç gün içinde teslim edilmelidir?
+Cevap: HATA: İşlem sırasında beklenmeyen bir hata oluştu: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 13:58:40
+Soru: Sağlık raporu kaç gün içinde teslim edilmelidir?
+Cevap: HATA: İşlem sırasında beklenmeyen bir hata oluştu: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).', 'status': 'NOT_FOUND'}}
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:00:16
+Soru: Uzaktan çalışma için kimden onay alınmalıdır?
+Cevap: Uzaktan çalışma için birim yöneticisinin onayı gereklidir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:00:37
+Soru: Sağlık raporu kaç gün içinde teslim edilmelidir?
+Cevap: Sağlık raporları en geç 3 iş günü içinde İnsan Kaynakları birimine teslim edilmelidir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:00:46
+Soru: Çalışanlara yemek kartı veriliyor mu?
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:16:09
+Soru: Yarı zamanlı personelin çalışma saatleri nedir?
+Cevap: 09:00-13:00 arasındadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:16:55
+Soru: Tam zamanlı personelin çalışma saatleri nedir?
+Cevap: Tam zamanlı personelin çalışma saatleri 08:30-17:30 arasındadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:17:16
+Soru: Aylık puantaj kayıtları ne zamana kadar İK portalına yüklenmelidir?
+Cevap: Aylık puantaj kayıtları her ayın son iş günü mesai bitimine kadar İK portalına yüklenmelidir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:18:02
+Soru: Yıllık izin talepleri en az kaç iş günü önceden bildirilmelidir?
+Cevap: Yıllık izin talepleri en az 5 iş günü önceden bildirilmelidir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:18:15
+Soru: Personelin yıllık izin süresi kaç iş günüdür?
+Cevap: Personelin yıllık izin süresi 20 iş günüdür.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:18:32
+Soru: Sağlık raporları en geç kaç iş günü içinde İnsan Kaynakları birimine teslim edilmelidir?
+Cevap: Sağlık raporları en geç 3 iş günü içinde İnsan Kaynakları birimine teslim edilmelidir.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:18:48
+Soru: Çalışanlara yemek kartı veriliyor mu?
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:18:59
+Soru: Şirketin kaç çalışanı vardır?
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
+Tarih/Saat: 2026-12-07 14:19:12
+Soru: Maaşlar hangi gün ödenmektedir?
+Cevap: Bu bilgi kurum belgesinde bulunmamaktadır.
+--------------------------------------------------
